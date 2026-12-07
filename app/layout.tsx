@@ -3,9 +3,8 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "NextBites · Quick recipes you'll actually cook",
-  description: "A tiny recipe app built with Next.js.",
+  description: "Browse recipes, search ingredients, and cook step-by-step with NextBites.",
 };
-
 export default function RootLayout({
   children,
 }: {

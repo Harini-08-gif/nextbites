@@ -1,7 +1,8 @@
 export default function Loading() {
   return (
-    <main>
-      <p>Loading recipes…</p>
-    </main>
+    <div className="p-6">
+  <p>Loading recipes…</p>
+  </div>
+    
   );
 }
